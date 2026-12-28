@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-28T13:57:39+05:30",
+  "method": "/usr/bin/time -v, one run each, sequential; peak_rss_mb is the largest single process",
+  "results": [
+    {
+      "test": "rust",
+      "status": "pass",
+      "seconds": 0.36,
+      "peak_rss_mb": 84,
+      "detail": "sum=5000050000"
+    },
+    {
+      "test": "kicad",
+      "status": "pass",
+      "seconds": 7,
+      "peak_rss_mb": 1544,
+      "detail": "DRC: 0 violations, 0 unconnected (demo's own); STEP: 18 solids with parts, 1 without, 2 VRML-only parts skipped"
+    },
+    {
+      "test": "diode_pcb",
+      "status": "pass",
+      "seconds": 2.46,
+      "peak_rss_mb": 1533,
+      "detail": "KiCad opened the layout: 2 parts, 1 connection to route (expected 2 and 1; no board outline yet)"
+    },
+    {
+      "test": "build123d",
+      "status": "pass",
+      "seconds": 2.52,
+      "peak_rss_mb": 341,
+      "detail": "{\"expected_mm3\": 7103.49, \"step_mm3\": 7103.49, \"stl_mm3\": 7103.5, \"checks\": {\"valid_solid\": true, \"step_volume\": true, \"bounding_box\": true, \"stl_volume\": true}}"
+    },
+    {
+      "test": "ngspice",
+      "status": "pass",
+      "seconds": 0.06,
+      "peak_rss_mb": 13,
+      "detail": "v(out)=8.000000 V, calculated 8.000000 V"
+    },
+    {
+      "test": "kicad_routing_tools",
+      "status": "pass",
+      "seconds": 19.09,
+      "peak_rss_mb": 1566,
+      "detail": "KiCad check: 14 unconnected before, 0 after; 0 violation types increased"
+    },
+    {
+      "test": "stm32_toolchain",
+      "status": "pass",
+      "seconds": 0.11,
+      "peak_rss_mb": 31,
+      "detail": "Cortex-M4F ELF with hard-float ABI; OpenOCD loads its ST-Link and STM32G4 scripts (no hardware used)"
+    },
+    {
+      "test": "backplane_hub",
+      "status": "pass",
+      "seconds": 1.1,
+      "peak_rss_mb": 185,
+      "detail": "hub answered HTTP 200 on localhost and stopped cleanly; MCP not covered by this test"
+    }
+  ]
+}

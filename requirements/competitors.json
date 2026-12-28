@@ -1,0 +1,23 @@
+{
+  "note": "Makers' published claims for 1200 mm fans unless stated. None were measured here. power_w and air_cmm hold [low, high] where a maker's own material disagrees with itself.",
+  "retrieved": "2026-12-28",
+  "sources": {
+    "atomberg-site": "https://atomberg.com/collections/1200mm-ceiling-fan (individual product pages)",
+    "atomberg-brochure": "https://www.switchofy.com/wp-content/uploads/2026/01/Atomberg_Fans.pdf (reseller copy)",
+    "orient-ecotech": "https://orientelectric.com/products/ecotech-prime-cx-5-star-bldc-ceiling-fan",
+    "havells-signia": "https://havells.com/fans/ceiling-fans/epic-signia-bldc-ceiling-fan-fhcps5sstg48-c.html",
+    "smartprix-gladius": "https://www.smartprix.com/fans/atomberg_aris_gladius_smart_12_vs_atomberg_aris_contour_smart_12-cpd1v8mxe9qo_pd17lodomws.php (retail listing)"
+  },
+  "fans": [
+    {"name": "Atomberg Renesa Halo", "sweep_mm": 1200, "air_cmm": [235, 235], "power_w": [35, 35], "rpm": 360, "noise_db": 58, "warranty_years": "3", "mrp_inr": 6500, "sources": ["atomberg-site", "atomberg-brochure"], "note": "Site says under 58 dB, brochure 57 dB."},
+    {"name": "Atomberg Renesa Elite", "sweep_mm": 1200, "air_cmm": [230, 235], "power_w": [35, 35], "rpm": 360, "noise_db": 58, "warranty_years": "5 (site), 3 (brochure)", "mrp_inr": 6700, "sources": ["atomberg-site", "atomberg-brochure"], "note": "Same product page gives 230 and 235 CMM."},
+    {"name": "Atomberg Aris Contour", "sweep_mm": 1200, "air_cmm": [250, 250], "power_w": [41, 41], "rpm": 300, "noise_db": 50, "warranty_years": "5 (site), 3 (brochure)", "mrp_inr": 10000, "sources": ["atomberg-site", "atomberg-brochure"], "note": ""},
+    {"name": "Atomberg Aris", "sweep_mm": 1200, "air_cmm": [250, 250], "power_w": [38, 41], "rpm": 290, "noise_db": 52, "warranty_years": "5", "mrp_inr": null, "sources": ["atomberg-site"], "note": "Same product page gives 38 W and 41 W."},
+    {"name": "Atomberg Studio Ventra", "sweep_mm": 1250, "air_cmm": [250, 250], "power_w": [38, 38], "rpm": 330, "noise_db": 56, "warranty_years": "5", "mrp_inr": null, "sources": ["atomberg-site"], "note": "A retail comparison site lists this model as 1250 mm; the product page is in the 1200 mm collection."},
+    {"name": "Atomberg Aris Gladius Smart", "sweep_mm": 1200, "air_cmm": [250, 250], "power_w": [41, 41], "rpm": 300, "noise_db": 57, "warranty_years": "3", "mrp_inr": null, "sources": ["smartprix-gladius"], "note": "Retail listing only. No current page found on Atomberg's site."},
+    {"name": "Orient Ecotech Prime CX", "sweep_mm": 1200, "air_cmm": [220, 230], "power_w": [28, 32], "rpm": 350, "noise_db": null, "warranty_years": "3", "mrp_inr": null, "sources": ["orient-ecotech"], "note": "Same page gives 28, 30 and 32 W, and 220 and 230 CMM."},
+    {"name": "Havells Epic Signia BLDC+", "sweep_mm": 1200, "air_cmm": [225, 225], "power_w": [30, 30], "rpm": 350, "noise_db": null, "warranty_years": "2", "mrp_inr": null, "sources": ["havells-signia"], "note": "Listed weight 4 kg."},
+    {"name": "Atomberg Renesa Halo 1400 mm", "sweep_mm": 1400, "air_cmm": [250, 250], "power_w": [35, 35], "rpm": 290, "noise_db": null, "warranty_years": "3", "mrp_inr": 6900, "sources": ["atomberg-brochure"], "note": "Larger sweep. Shown because it matches the project target exactly."}
+  ],
+  "not_published": ["motor efficiency", "standby power", "airflow at lower speeds", "field reliability", "manufacturing cost", "noise test method"]
+}

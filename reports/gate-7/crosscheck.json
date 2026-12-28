@@ -1,0 +1,122 @@
+[
+ {
+  "check": "Plated holes by size",
+  "got": "{0.2: 12, 0.3: 301, 0.4: 16, 0.9: 3, 1.0: 6, 1.7: 5}",
+  "want": "{0.2: 12, 0.3: 301, 0.4: 16, 0.9: 3, 1.0: 6, 1.7: 5}",
+  "ok": true
+ },
+ {
+  "check": "Unplated holes by size",
+  "got": "{3.2: 3}",
+  "want": "{3.2: 3}",
+  "ok": true
+ },
+ {
+  "check": "Drill files beside the artwork are the same files",
+  "got": "[True, True]",
+  "want": "[True, True]",
+  "ok": true
+ },
+ {
+  "check": "Board diameter in the outline file, mm",
+  "got": "92.0",
+  "want": "92.0",
+  "ok": true
+ },
+ {
+  "check": "Gerber layers",
+  "got": "11",
+  "want": "11",
+  "ok": true
+ },
+ {
+  "check": "Copper files are the layers they are named after",
+  "got": "{'B_Cu': 4, 'F_Cu': 1, 'In1_Cu': 2, 'In2_Cu': 3}",
+  "want": "{'B_Cu': 4, 'F_Cu': 1, 'In1_Cu': 2, 'In2_Cu': 3}",
+  "ok": true
+ },
+ {
+  "check": "The job file lists the files that are there",
+  "got": "[]",
+  "want": "[]",
+  "ok": true
+ },
+ {
+  "check": "Plane copper on In1_Cu, mm2, file against board",
+  "got": "6102",
+  "want": "6102",
+  "ok": true
+ },
+ {
+  "check": "Plane copper on In2_Cu, mm2, file against board",
+  "got": "5895",
+  "want": "5895",
+  "ok": true
+ },
+ {
+  "check": "Plane copper on B_Cu, mm2, file against board",
+  "got": "6047",
+  "want": "6047",
+  "ok": true
+ },
+ {
+  "check": "Copper layers with tracks, pads or planes",
+  "got": "4",
+  "want": "4",
+  "ok": true
+ },
+ {
+  "check": "Paste openings, top (flashes or shapes) against pads",
+  "got": "161",
+  "want": "161",
+  "ok": true
+ },
+ {
+  "check": "Paste openings, bottom",
+  "got": "0",
+  "want": "0",
+  "ok": true
+ },
+ {
+  "check": "Parts in the BOM",
+  "got": "52",
+  "want": "52",
+  "ok": true
+ },
+ {
+  "check": "Placement file covers the same parts as the BOM",
+  "got": "[]",
+  "want": "[]",
+  "ok": true
+ },
+ {
+  "check": "BOM lines without a part number",
+  "got": "[]",
+  "want": "[]",
+  "ok": true
+ },
+ {
+  "check": "Board parts against schematic parts",
+  "got": "73",
+  "want": "73",
+  "ok": true
+ },
+ {
+  "check": "Parts placed outside the board",
+  "got": "[]",
+  "want": "[]",
+  "ok": true
+ },
+ {
+  "check": "Layer stack in the job file: copper, insulation, finish",
+  "got": "([0.035, 0.035, 0.035, 0.035], [0.21, 1.02, 0.21], 'ENIG')",
+  "want": "([0.035, 0.035, 0.035, 0.035], [0.21, 1.02, 0.21], 'ENIG')",
+  "ok": true
+ },
+ {
+  "check": "Revision in the job file",
+  "got": "A",
+  "want": "A",
+  "ok": true
+ }
+]

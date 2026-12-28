@@ -1,0 +1,32 @@
+Part,Qty,Material,"Mass each (g, CAD)",Specification
+Retaining ring,3,steel,1.4,"DIN 471, 17 x 1"
+Bearing spacer upper,1,steel,2.7,Made to the CAD model
+Bearing spacer lower,1,steel,2.3,Made to the CAD model
+"Shaft (fixed, hollow)",1,steel,148.2,"17 mm steel tube, 10 mm bore"
+Stator hub,1,aluminium,69.9,Made to the CAD model
+Stator core (reference),1,steel,765.2,Made to the CAD model
+Windings (reference),1,winding,234.5,Made to the CAD model
+Magnets (reference),1,magnet,164.0,Made to the CAD model
+Rotor ring,1,steel,270.4,Made to the CAD model
+Upper housing,1,aluminium,322.0,Made to the CAD model
+Lower housing,1,aluminium,322.0,Made to the CAD model
+Bearing 6203 upper,1,steel,97.0,"6203, 17 x 40 x 12, shielded"
+Bearing 6203 lower,1,steel,97.0,"6203, 17 x 40 x 12, shielded"
+Blade,3,abs,453.5,Made to the CAD model
+Blade arm,3,aluminium,107.2,Made to the CAD model
+Blade screws,3,steel,30.7,"Set per blade: 4 x M5 x 16 with nut (arm to housing), 3 x M5 through-screw (blade to arm)"
+Pod upper housing,1,pa_gf,49.3,Made to the CAD model
+Pod carrier plate,1,aluminium,27.0,Made to the CAD model
+Pod screw,3,steel,0.7,M3 x 8
+Pod cover,1,pc,62.4,Made to the CAD model
+Infrared window,1,pc,0.4,Made to the CAD model
+Light guide,1,pc,0.1,Made to the CAD model
+Cover screw,3,steel,2.4,M3 x 35
+Board screw,3,steel,1.0,M3 x 10
+Coupler,1,steel,264.0,Made to the CAD model
+Downrod,1,steel,381.7,26.7 x 2.6 mm steel tube
+Canopy,1,abs,50.3,Made to the CAD model
+Ceiling bracket (reference),1,steel,135.8,Made to the CAD model
+Suspension bolt (reference),1,steel,27.1,M10 x 44 with split pin
+Downrod bolt (reference),1,steel,8.9,M6 x 40 with split pin
+Shaft bolt,2,steel,8.9,M6 x 40 with locknut

@@ -1,0 +1,226 @@
+{
+ "limit_percent": 80,
+ "rows": [
+  {
+   "part": "C1, C2, C3, C4, C5, C6, C10, C11",
+   "stress_kind": "Voltage",
+   "stress": 26.4,
+   "rating": 50,
+   "unit": "V",
+   "percent": 52.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "C13",
+   "stress_kind": "Voltage",
+   "stress": 26.4,
+   "rating": 100,
+   "unit": "V",
+   "percent": 26.4,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "C16",
+   "stress_kind": "Voltage",
+   "stress": 5.7,
+   "rating": 25,
+   "unit": "V",
+   "percent": 22.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "C12",
+   "stress_kind": "Voltage",
+   "stress": 5.5,
+   "rating": 25,
+   "unit": "V",
+   "percent": 22.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "C14",
+   "stress_kind": "Voltage",
+   "stress": 3.46,
+   "rating": 25,
+   "unit": "V",
+   "percent": 13.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "C8, C9, C19",
+   "stress_kind": "Voltage",
+   "stress": 3.4,
+   "rating": 25,
+   "unit": "V",
+   "percent": 13.6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "C7",
+   "stress_kind": "Voltage",
+   "stress": 5.5,
+   "rating": 50,
+   "unit": "V",
+   "percent": 11.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "C17, C18, C20, C21",
+   "stress_kind": "Voltage",
+   "stress": 3.4,
+   "rating": 50,
+   "unit": "V",
+   "percent": 6.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "C15",
+   "stress_kind": "Voltage",
+   "stress": 1.65,
+   "rating": 25,
+   "unit": "V",
+   "percent": 6.6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "U2 motor driver",
+   "stress_kind": "Supply voltage",
+   "stress": 26.4,
+   "rating": 35,
+   "unit": "V",
+   "percent": 75.4,
+   "ok": true,
+   "note": "35 V is the highest recommended; damage limit 40 V"
+  },
+  {
+   "part": "U2 motor driver",
+   "stress_kind": "Highest transient simulated",
+   "stress": 31.759,
+   "rating": 40,
+   "unit": "V",
+   "percent": 79.4,
+   "ok": true,
+   "note": "Braking energy pushed back into a blocked supply"
+  },
+  {
+   "part": "U2 motor driver",
+   "stress_kind": "Phase current, peak",
+   "stress": 1.616,
+   "rating": 3.5,
+   "unit": "A",
+   "percent": 46.2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "U1 3.3 V converter",
+   "stress_kind": "Input voltage",
+   "stress": 26.4,
+   "rating": 36,
+   "unit": "V",
+   "percent": 73.3,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "U1 3.3 V converter",
+   "stress_kind": "Output current",
+   "stress": 0.5,
+   "rating": 3,
+   "unit": "A",
+   "percent": 16.7,
+   "ok": true,
+   "note": "0.5 A: supply capability asked for by the Wi-Fi module's datasheet"
+  },
+  {
+   "part": "Q1 reverse-polarity switch",
+   "stress_kind": "Drain voltage, supply reversed",
+   "stress": 26.4,
+   "rating": 60,
+   "unit": "V",
+   "percent": 44.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Q1 reverse-polarity switch",
+   "stress_kind": "Gate voltage",
+   "stress": 11.904,
+   "rating": 20,
+   "unit": "V",
+   "percent": 59.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "F1 fuse",
+   "stress_kind": "Continuous current at the lowest supply voltage",
+   "stress": 1.343,
+   "rating": 3,
+   "unit": "A",
+   "percent": 44.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "L1 inductor",
+   "stress_kind": "Current",
+   "stress": 0.5,
+   "rating": 3.6,
+   "unit": "A",
+   "percent": 13.9,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "J1 supply plug",
+   "stress_kind": "Current",
+   "stress": 1.343,
+   "rating": 10,
+   "unit": "A",
+   "percent": 13.4,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "J2 motor plug",
+   "stress_kind": "Phase current, rms",
+   "stress": 1.143,
+   "rating": 10,
+   "unit": "A",
+   "percent": 11.4,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "R1 100k",
+   "stress_kind": "Power",
+   "stress": 2.074,
+   "rating": 100,
+   "unit": "mW",
+   "percent": 2.1,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "C1, C2 bulk capacitors",
+   "stress_kind": "Ripple current each",
+   "stress": 0.24,
+   "rating": 0.67,
+   "unit": "A",
+   "percent": 35.8,
+   "ok": true,
+   "note": ""
+  }
+ ],
+ "ok": true
+}

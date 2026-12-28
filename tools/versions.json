@@ -1,0 +1,69 @@
+{
+  "platform": "Ubuntu 26.04 x86_64",
+  "system_packages": {
+    "installed_by": "scripts/setup-system.sh",
+    "kicad_source": "ppa:kicad/kicad-10.0-releases",
+    "other_source": "Ubuntu 26.04 archive",
+    "packages": {
+      "kicad": "10.0.9~ubuntu26.04.1",
+      "kicad-symbols": "10.0.9~ubuntu26.04.1",
+      "kicad-footprints": "10.0.9~ubuntu26.04.1",
+      "kicad-packages3d": "10.0.9~ubuntu26.04.1",
+      "kicad-demos": "10.0.9~ubuntu26.04.1",
+      "ngspice": "45.2+ds-1",
+      "cmake": "4.2.3-2ubuntu2",
+      "ninja-build": "1.13.2-1",
+      "pkg-config": "2.5.1-4",
+      "build-essential": "12.12ubuntu2.26.04.2",
+      "gcc-arm-none-eabi": "15:14.2.rel1-1",
+      "binutils-arm-none-eabi": "2.45.50.20251209-1ubuntu1+23build1",
+      "libnewlib-arm-none-eabi": "4.6.0.20260123-1",
+      "openocd": "0.12.0-3build3"
+    }
+  },
+  "user_tools": {
+    "installed_by": "scripts/setup.sh",
+    "rust": {
+      "version": "1.101.0",
+      "method": "rustup-init 1.29.4, SHA-256 verified"
+    },
+    "python": {
+      "version": "3.12.16",
+      "method": "uv 0.14.0"
+    },
+    "build123d": {
+      "version": "0.15.0",
+      "method": "PyPI",
+      "lock": "tools/cad-requirements.lock"
+    },
+    "diode_pcb": {
+      "launcher": "0.2.8",
+      "toolchain": "0.4.122",
+      "method": "official binary, launcher SHA-256 verified; launcher downloads the toolchain itself"
+    },
+    "kicad_routing_tools": {
+      "version": "0.25.2",
+      "commit": "c2cd38ec5c0e0073ef5db7dda5ad8c9afa426265",
+      "router_binary": "prebuilt, SHA-256 verified; reports itself as 0.25.0",
+      "lock": "tools/routing-requirements.lock"
+    },
+    "three_js": {
+      "version": "0.170.0",
+      "method": "npm registry archive, SHA-256 verified; unpacked as data, never installed or run with Node"
+    }
+  },
+  "optional": {
+    "backplane": {
+      "version": "0.17.3",
+      "method": "official installer after review, SHA-256 verified; not installed by setup.sh"
+    }
+  },
+  "already_present": {
+    "git": "2.53.0",
+    "gcc": "15.2.0",
+    "node": "22.22.1",
+    "docker": "29.1.3",
+    "codex": "0.178.0",
+    "uv": "0.14.0"
+  }
+}

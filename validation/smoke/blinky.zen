@@ -1,0 +1,16 @@
+# ```pcb
+# [workspace]
+# pcb-version = "0.4"
+# ```
+
+# Based on the example in the diodeinc/pcb README, reduced to 2 layers.
+Resistor = Module("@stdlib/generics/Resistor.zen")
+Led = Module("@stdlib/generics/Led.zen")
+
+VCC = Power()
+GND = Ground()
+LED_ANODE = Net()
+
+Resistor(name="R1", value="1kohm", package="0402", P1=VCC, P2=LED_ANODE)
+Led(name="D1", package="0402", color="red", A=LED_ANODE, K=GND)
+Board(name="blinky", layers=2, layout_path="layout/blinky")

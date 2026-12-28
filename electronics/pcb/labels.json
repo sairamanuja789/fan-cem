@@ -1,0 +1,7 @@
+[
+ {"s":"BLDC FAN CONTROLLER","x":19,"y":-13.6,"size":1.3}, {"s":"rev A  24 V DC ONLY  TEST PROJECT","x":19,"y":-11.4,"size":0.9},
+ {"s":"PAIR","x":35.2,"y":-6.5,"size":1.0,"rot":90}, {"s":"3V3","x":26.6,"y":-34,"size":0.8},{"s":"TX","x":26.3,"y":-31.46,"size":0.8},{"s":"RX","x":26.3,"y":-28.92,"size":0.8},{"s":"EN","x":26.3,"y":-26.38,"size":0.8},{"s":"BOOT","x":27.1,"y":-23.84,"size":0.8},{"s":"GND","x":26.7,"y":-21.3,"size":0.8},
+ {"s":"24 V IN","x":-28.6,"y":-0.5,"size":1.4,"rot":90,"back":true}, {"s":"+","x":-31.0,"y":1.5,"size":1.8,"back":true}, {"s":"-","x":-31.0,"y":-2.5,"size":1.8,"back":true},
+ {"s":"MOTOR","x":3,"y":20.6,"size":1.4,"back":true}, {"s":"A","x":-0.96,"y":34.6,"size":1.2,"back":true}, {"s":"B","x":3,"y":34.6,"size":1.2,"back":true}, {"s":"C","x":6.96,"y":34.6,"size":1.2,"back":true},
+ {"s":"CEILING SIDE","x":10,"y":-14,"size":1.4,"back":true}, {"s":"NO MAINS","x":10,"y":-11,"size":1.4,"back":true}
+]

@@ -1,0 +1,57 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-28T13:33:21",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/ccf5a055-e1e7-53de-937a-f142e96af781",
+            "violations": []
+        },
+        {
+            "path": "/24 V input, protection and 3.3 V supply/",
+            "uuid_path": "/ccf5a055-e1e7-53de-937a-f142e96af781/1d322b3c-4ba8-5d47-8e11-cbad468c8834",
+            "violations": []
+        },
+        {
+            "path": "/Three-phase motor drive/",
+            "uuid_path": "/ccf5a055-e1e7-53de-937a-f142e96af781/2f4cbf1e-d7f5-592f-8940-e5c30f706e3a",
+            "violations": []
+        },
+        {
+            "path": "/Wi-Fi controller and programming/",
+            "uuid_path": "/ccf5a055-e1e7-53de-937a-f142e96af781/25585a34-3ee3-55e8-99dd-0723e49ecf12",
+            "violations": []
+        },
+        {
+            "path": "/Remote receiver, temperature sensor and test points/",
+            "uuid_path": "/ccf5a055-e1e7-53de-937a-f142e96af781/c7d51047-9a63-5523-94e6-b3654ead8608",
+            "violations": []
+        }
+    ],
+    "source": "fan-controller.kicad_sch"
+}

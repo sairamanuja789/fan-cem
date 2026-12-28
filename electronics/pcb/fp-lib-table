@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "fan") (type "KiCad") (uri "${KIPRJMOD}/fan.pretty") (options "") (descr "Project footprints")))

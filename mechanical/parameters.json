@@ -1,0 +1,20 @@
+{
+ "_note": "All sizes in mm. Z points up, z = 0 is the motor mid-plane. Blade and board sizes come from architecture/parameters.json. Motor sizes are provisional.",
+ "shaft": {"od": 17, "bore": 10, "top": 88, "bottom": -43, "wire_hole": 2.4, "flat": 0.8},
+ "retaining_ring": {"_note": "DIN 471, 17 x 1", "t": 1.0, "groove_r": 8.1, "groove_w": 1.1, "outer_r": 11.2},
+ "spacer_r": 10.75,
+ "bearing": {"od": 40, "width": 12, "z_inner": 12.5},
+ "stator": {"od": 109, "hub_r": 22, "yoke_r": 32, "tooth_w": 9, "shoe_r": 50.5, "slots": 12, "coil_t": 2.4, "coil_end": 6},
+ "rotor": {"magnet_ri": 55.5, "magnet_t": 3, "magnet_h": 22, "poles": 14, "iron_t": 3.5, "iron_h": 26, "wall": 4, "half_height": 27, "plate": 3,
+           "ring_r": 98, "ring_t": 3, "boss_r": 24},
+ "arm": {"material": "aluminium", "t": 5, "sink": 1.0, "inner_r": 70, "outer_r": 215, "inner_w": 60, "outer_w": 54, "bolts_inner": [[78, 18], [78, -18], [91, 18], [91, -18]], "bolts_blade": [165, 183, 201]},
+ "blade": {"material": "abs", "stiffness": "abs", "thickness": 0.06, "camber": 0.04, "camber_pos": 0.4, "sections": 7, "tip_clip": 28, "root_clip": 34},
+ "pod": {"od": 112, "wall": 2.5, "top": -35, "top_t": 2.5, "floor_t": 2.4, "parting": -47, "carrier_r": 30, "carrier_t": 4,
+         "post_od": 7, "cover_screw_r": 50.4, "cover_screw_angles": [90, 210, 330], "vents": 18, "vent_w": 2, "vent_h": 12,
+         "ir_window_d": 14, "ir_xy": [30.54, 14.6], "led_xy": [38.5, 1.5], "button_xy": [38.6, -6.5]},
+ "coupler": {"od": 34, "z0": 50, "z1": 112, "stop": 90},
+ "downrod": {"od": 26.7, "wall": 2.6, "length": 250},
+ "canopy": {"od": 124, "height": 50, "wall": 1.6, "chamfer": 6, "gap_to_ceiling": 2},
+ "density_g_cm3": {"steel": 7.85, "aluminium": 2.7, "copper": 8.9, "winding": 4.8, "magnet": 7.4, "abs": 1.05, "pc": 1.2, "pa_gf": 1.35},
+ "limits": {"rotor_gap_min": 0.9, "spin_gap_min": 0.9, "pod_gap_min": 5, "board_to_wall_min": 1.0, "cover_to_parts_min": 1.5, "blade_skin_min": 1.0, "antenna_to_metal_min": 15, "mass_max_kg": 5.5, "flap_per_rev_min": 3.3, "flap_clear_percent": 6, "arm_stress_max_mpa": 20}
+}

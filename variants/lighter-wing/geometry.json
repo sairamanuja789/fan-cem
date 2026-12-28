@@ -1,0 +1,1141 @@
+{
+ "design": "lighter-wing",
+ "revision": "741f508ce5d2",
+ "evidence": "CAD model",
+ "parts": 56,
+ "solids": 225,
+ "min": [
+  -468.8496,
+  -593.0916,
+  -88.0
+ ],
+ "max": [
+  567.5138,
+  433.5253,
+  354.5
+ ],
+ "total_kg": 4.9257,
+ "invalid": [],
+ "seconds": 37.4,
+ "part": {
+  "Retaining ring 1": {
+   "solids": 1,
+   "faces": 6,
+   "valid": true,
+   "volume_mm3": 173.118,
+   "area_mm2": 465.991,
+   "min": [
+    -11.2,
+    -11.2,
+    24.5
+   ],
+   "max": [
+    11.02,
+    11.2,
+    25.5
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 1.36
+  },
+  "Retaining ring 2": {
+   "solids": 1,
+   "faces": 6,
+   "valid": true,
+   "volume_mm3": 173.118,
+   "area_mm2": 465.991,
+   "min": [
+    -11.2,
+    -11.2,
+    -25.5
+   ],
+   "max": [
+    11.02,
+    11.2,
+    -24.5
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 1.36
+  },
+  "Retaining ring 3": {
+   "solids": 1,
+   "faces": 6,
+   "valid": true,
+   "volume_mm3": 173.118,
+   "area_mm2": 465.991,
+   "min": [
+    -11.2,
+    -11.2,
+    -41.4
+   ],
+   "max": [
+    11.02,
+    11.2,
+    -40.4
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 1.36
+  },
+  "Bearing spacer upper": {
+   "solids": 1,
+   "faces": 4,
+   "valid": true,
+   "volume_mm3": 340.176,
+   "area_mm2": 574.519,
+   "min": [
+    -10.75,
+    -10.75,
+    10.0
+   ],
+   "max": [
+    10.75,
+    10.75,
+    12.5
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 2.67
+  },
+  "Bearing spacer lower": {
+   "solids": 3,
+   "faces": 18,
+   "valid": true,
+   "volume_mm3": 289.34,
+   "area_mm2": 522.832,
+   "min": [
+    -10.75,
+    -10.75,
+    -12.5
+   ],
+   "max": [
+    10.6448,
+    10.75,
+    -10.0
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 2.27
+  },
+  "Shaft (fixed, hollow)": {
+   "solids": 1,
+   "faces": 25,
+   "valid": true,
+   "volume_mm3": 18872.718,
+   "area_mm2": 11612.139,
+   "min": [
+    -8.5,
+    -8.5,
+    -43.0
+   ],
+   "max": [
+    8.5,
+    8.5,
+    88.0
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 148.15
+  },
+  "Stator hub": {
+   "solids": 1,
+   "faces": 4,
+   "valid": true,
+   "volume_mm3": 25871.016,
+   "area_mm2": 6419.845,
+   "min": [
+    -22.0,
+    -22.0,
+    -10.0
+   ],
+   "max": [
+    22.0,
+    22.0,
+    10.0
+   ],
+   "material": "aluminium",
+   "group": "stationary",
+   "mass_g": 69.85
+  },
+  "Stator core (reference)": {
+   "solids": 1,
+   "faces": 99,
+   "valid": true,
+   "volume_mm3": 97482.151,
+   "area_mm2": 34815.485,
+   "min": [
+    -54.5,
+    -54.5,
+    -10.0
+   ],
+   "max": [
+    54.5,
+    54.5,
+    10.0
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 765.23
+  },
+  "Windings (reference)": {
+   "solids": 12,
+   "faces": 120,
+   "valid": true,
+   "volume_mm3": 48862.869,
+   "area_mm2": 34284.566,
+   "min": [
+    -49.2,
+    -49.2,
+    -16.0
+   ],
+   "max": [
+    49.2,
+    49.2,
+    16.0
+   ],
+   "material": "winding",
+   "group": "stationary",
+   "mass_g": 234.54
+  },
+  "Magnets (reference)": {
+   "solids": 14,
+   "faces": 84,
+   "valid": true,
+   "volume_mm3": 22158.895,
+   "area_mm2": 18635.223,
+   "min": [
+    -58.4945,
+    -58.5,
+    -11.0
+   ],
+   "max": [
+    58.4945,
+    58.5,
+    11.0
+   ],
+   "material": "magnet",
+   "group": "rotating",
+   "mass_g": 163.98
+  },
+  "Rotor ring": {
+   "solids": 1,
+   "faces": 4,
+   "valid": true,
+   "volume_mm3": 34449.134,
+   "area_mm2": 22335.153,
+   "min": [
+    -62.0,
+    -62.0,
+    -13.0
+   ],
+   "max": [
+    62.0,
+    62.0,
+    13.0
+   ],
+   "material": "steel",
+   "group": "rotating",
+   "mass_g": 270.43
+  },
+  "Upper housing": {
+   "solids": 1,
+   "faces": 99,
+   "valid": true,
+   "volume_mm3": 101107.027,
+   "area_mm2": 66175.97,
+   "min": [
+    -98.0,
+    -97.0891,
+    0.0
+   ],
+   "max": [
+    98.0,
+    97.0891,
+    27.0
+   ],
+   "material": "aluminium",
+   "group": "rotating",
+   "mass_g": 272.99
+  },
+  "Lower housing": {
+   "solids": 1,
+   "faces": 99,
+   "valid": true,
+   "volume_mm3": 101107.027,
+   "area_mm2": 66175.97,
+   "min": [
+    -98.0,
+    -97.0891,
+    -27.0
+   ],
+   "max": [
+    98.0,
+    97.0891,
+    0.0
+   ],
+   "material": "aluminium",
+   "group": "rotating",
+   "mass_g": 272.99
+  },
+  "Bearing 6203 upper": {
+   "solids": 1,
+   "faces": 4,
+   "valid": true,
+   "volume_mm3": 12355.884,
+   "area_mm2": 4208.163,
+   "min": [
+    -20.0,
+    -20.0,
+    12.5
+   ],
+   "max": [
+    20.0,
+    20.0,
+    24.5
+   ],
+   "material": "steel",
+   "group": "bearing",
+   "mass_g": 96.99
+  },
+  "Bearing 6203 lower": {
+   "solids": 1,
+   "faces": 4,
+   "valid": true,
+   "volume_mm3": 12355.884,
+   "area_mm2": 4208.163,
+   "min": [
+    -20.0,
+    -20.0,
+    -24.5
+   ],
+   "max": [
+    20.0,
+    20.0,
+    -12.5
+   ],
+   "material": "steel",
+   "group": "bearing",
+   "mass_g": 96.99
+  },
+  "Blade 1": {
+   "solids": 1,
+   "faces": 105,
+   "valid": true,
+   "volume_mm3": 332375.919,
+   "area_mm2": 309785.544,
+   "min": [
+    70.3999,
+    -89.0481,
+    -33.4993
+   ],
+   "max": [
+    567.5138,
+    220.5382,
+    32.7469
+   ],
+   "material": "abs",
+   "group": "rotating",
+   "mass_g": 348.99
+  },
+  "Blade arm 1": {
+   "solids": 1,
+   "faces": 23,
+   "valid": true,
+   "volume_mm3": 39696.144,
+   "area_mm2": 18614.734,
+   "min": [
+    70.0,
+    -30.0,
+    -7.3179
+   ],
+   "max": [
+    215.0,
+    30.0,
+    16.447
+   ],
+   "material": "aluminium",
+   "group": "rotating",
+   "mass_g": 107.18
+  },
+  "Blade screws 1": {
+   "solids": 7,
+   "faces": 43,
+   "valid": true,
+   "volume_mm3": 3617.162,
+   "area_mm2": 3341.857,
+   "min": [
+    73.4,
+    -22.6,
+    -7.0
+   ],
+   "max": [
+    205.5998,
+    22.6,
+    14.4347
+   ],
+   "material": "steel",
+   "group": "rotating",
+   "mass_g": 28.39
+  },
+  "Blade 2": {
+   "solids": 1,
+   "faces": 105,
+   "valid": true,
+   "volume_mm3": 332375.919,
+   "area_mm2": 309785.544,
+   "min": [
+    -468.8496,
+    22.3004,
+    -33.4993
+   ],
+   "max": [
+    37.8857,
+    433.5253,
+    32.7469
+   ],
+   "material": "abs",
+   "group": "rotating",
+   "mass_g": 348.99
+  },
+  "Blade arm 2": {
+   "solids": 1,
+   "faces": 23,
+   "valid": true,
+   "volume_mm3": 39696.144,
+   "area_mm2": 18614.734,
+   "min": [
+    -130.0111,
+    45.6218,
+    -7.3179
+   ],
+   "max": [
+    -9.0192,
+    199.5209,
+    16.447
+   ],
+   "material": "aluminium",
+   "group": "rotating",
+   "mass_g": 107.18
+  },
+  "Blade screws 2": {
+   "solids": 7,
+   "faces": 43,
+   "valid": true,
+   "volume_mm3": 3617.162,
+   "area_mm2": 3341.857,
+   "min": [
+    -106.982,
+    53.95,
+    -7.0
+   ],
+   "max": [
+    -18.8115,
+    177.8737,
+    14.4347
+   ],
+   "material": "steel",
+   "group": "rotating",
+   "mass_g": 28.39
+  },
+  "Blade 3": {
+   "solids": 1,
+   "faces": 105,
+   "valid": true,
+   "volume_mm3": 332375.919,
+   "area_mm2": 309785.544,
+   "min": [
+    -249.9516,
+    -593.0916,
+    -33.4993
+   ],
+   "max": [
+    38.7173,
+    -21.6562,
+    32.7469
+   ],
+   "material": "abs",
+   "group": "rotating",
+   "mass_g": 348.99
+  },
+  "Blade arm 3": {
+   "solids": 1,
+   "faces": 23,
+   "valid": true,
+   "volume_mm3": 39696.144,
+   "area_mm2": 18614.734,
+   "min": [
+    -130.5803,
+    -199.1923,
+    -7.3179
+   ],
+   "max": [
+    -9.0192,
+    -45.6218,
+    16.447
+   ],
+   "material": "aluminium",
+   "group": "rotating",
+   "mass_g": 107.18
+  },
+  "Blade screws 3": {
+   "solids": 7,
+   "faces": 43,
+   "valid": true,
+   "volume_mm3": 3617.162,
+   "area_mm2": 3341.857,
+   "min": [
+    -103.8813,
+    -179.8064,
+    -7.0
+   ],
+   "max": [
+    -18.8115,
+    -53.95,
+    14.4347
+   ],
+   "material": "steel",
+   "group": "rotating",
+   "mass_g": 28.39
+  },
+  "Hub cover lower": {
+   "solids": 1,
+   "faces": 42,
+   "valid": true,
+   "volume_mm3": 43565.3,
+   "area_mm2": 51571.452,
+   "min": [
+    -120.0,
+    -113.7622,
+    -46.0
+   ],
+   "max": [
+    101.2444,
+    114.105,
+    4.0
+   ],
+   "material": "abs",
+   "group": "rotating",
+   "mass_g": 45.74
+  },
+  "Hub cover upper": {
+   "solids": 1,
+   "faces": 33,
+   "valid": true,
+   "volume_mm3": 57612.046,
+   "area_mm2": 64414.588,
+   "min": [
+    -120.0,
+    -113.7628,
+    3.0
+   ],
+   "max": [
+    83.7499,
+    114.0423,
+    40.0066
+   ],
+   "material": "abs",
+   "group": "rotating",
+   "mass_g": 60.49
+  },
+  "Hub screw 1": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 198.392,
+   "area_mm2": 277.481,
+   "min": [
+    40.25,
+    71.7282,
+    -11.4
+   ],
+   "max": [
+    45.75,
+    77.2282,
+    11.0
+   ],
+   "material": "steel",
+   "group": "rotating",
+   "mass_g": 1.56
+  },
+  "Hub screw 2": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 198.392,
+   "area_mm2": 277.481,
+   "min": [
+    -88.75,
+    -2.75,
+    -11.4
+   ],
+   "max": [
+    -83.25,
+    2.75,
+    11.0
+   ],
+   "material": "steel",
+   "group": "rotating",
+   "mass_g": 1.56
+  },
+  "Hub screw 3": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 198.392,
+   "area_mm2": 277.481,
+   "min": [
+    40.25,
+    -77.2282,
+    -11.4
+   ],
+   "max": [
+    45.75,
+    -71.7282,
+    11.0
+   ],
+   "material": "steel",
+   "group": "rotating",
+   "mass_g": 1.56
+  },
+  "Pod upper housing": {
+   "solids": 1,
+   "faces": 107,
+   "valid": true,
+   "volume_mm3": 36494.347,
+   "area_mm2": 30459.248,
+   "min": [
+    -56.0,
+    -56.0,
+    -63.5
+   ],
+   "max": [
+    56.0,
+    56.0,
+    -35.0
+   ],
+   "material": "pa_gf",
+   "group": "stationary",
+   "mass_g": 49.27
+  },
+  "Pod carrier plate": {
+   "solids": 1,
+   "faces": 10,
+   "valid": true,
+   "volume_mm3": 10010.182,
+   "area_mm2": 6275.812,
+   "min": [
+    -30.0,
+    -30.0,
+    -41.5
+   ],
+   "max": [
+    30.0,
+    30.0,
+    -37.5
+   ],
+   "material": "aluminium",
+   "group": "stationary",
+   "mass_g": 27.03
+  },
+  "Pod screw 1": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 90.28,
+   "area_mm2": 142.188,
+   "min": [
+    17.1186,
+    8.7,
+    -41.5
+   ],
+   "max": [
+    22.7186,
+    14.3,
+    -33.2
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 0.71
+  },
+  "Pod screw 2": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 90.28,
+   "area_mm2": 142.188,
+   "min": [
+    -22.7186,
+    8.7,
+    -41.5
+   ],
+   "max": [
+    -17.1186,
+    14.3,
+    -33.2
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 0.71
+  },
+  "Pod screw 3": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 90.28,
+   "area_mm2": 142.188,
+   "min": [
+    -2.8,
+    -25.8,
+    -41.5
+   ],
+   "max": [
+    2.8,
+    -20.2,
+    -33.2
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 0.71
+  },
+  "Board screw 1": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 124.187,
+   "area_mm2": 184.349,
+   "min": [
+    -2.8,
+    37.2,
+    -67.1
+   ],
+   "max": [
+    2.8,
+    42.8,
+    -54.5
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 0.97
+  },
+  "Board screw 2": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 124.187,
+   "area_mm2": 184.349,
+   "min": [
+    31.84,
+    -22.8,
+    -67.1
+   ],
+   "max": [
+    37.44,
+    -17.2,
+    -54.5
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 0.97
+  },
+  "Board screw 3": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 124.187,
+   "area_mm2": 184.349,
+   "min": [
+    -37.44,
+    -22.8,
+    -67.1
+   ],
+   "max": [
+    -31.84,
+    -17.2,
+    -54.5
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 0.97
+  },
+  "Pod lens": {
+   "solids": 1,
+   "faces": 23,
+   "valid": true,
+   "volume_mm3": 54072.643,
+   "area_mm2": 55003.209,
+   "min": [
+    -83.8618,
+    -83.8618,
+    -88.0
+   ],
+   "max": [
+    83.8618,
+    83.8618,
+    -50.6573
+   ],
+   "material": "pc",
+   "group": "stationary",
+   "mass_g": 64.89
+  },
+  "Light guide": {
+   "solids": 1,
+   "faces": 3,
+   "valid": true,
+   "volume_mm3": 44.774,
+   "area_mm2": 76.654,
+   "min": [
+    37.1,
+    0.1,
+    -81.3915
+   ],
+   "max": [
+    39.9,
+    2.9,
+    -73.6
+   ],
+   "material": "pc",
+   "group": "stationary",
+   "mass_g": 0.05
+  },
+  "Light ring": {
+   "solids": 1,
+   "faces": 8,
+   "valid": true,
+   "volume_mm3": 10387.754,
+   "area_mm2": 15804.077,
+   "min": [
+    -83.3618,
+    -83.3618,
+    -52.0
+   ],
+   "max": [
+    83.3618,
+    83.3618,
+    -41.5
+   ],
+   "material": "pc",
+   "group": "stationary",
+   "mass_g": 12.47
+  },
+  "Cover screw 1": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 268.237,
+   "area_mm2": 370.609,
+   "min": [
+    -2.75,
+    47.65,
+    -72.2811
+   ],
+   "max": [
+    2.75,
+    53.15,
+    -40.0
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 2.11
+  },
+  "Screw cap 1": {
+   "solids": 1,
+   "faces": 3,
+   "valid": true,
+   "volume_mm3": 65.81,
+   "area_mm2": 99.873,
+   "min": [
+    -2.85,
+    47.55,
+    -77.0662
+   ],
+   "max": [
+    2.85,
+    53.25,
+    -73.0811
+   ],
+   "material": "pc",
+   "group": "stationary",
+   "mass_g": 0.08
+  },
+  "Cover screw 2": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 268.237,
+   "area_mm2": 370.609,
+   "min": [
+    -46.3977,
+    -27.95,
+    -72.2811
+   ],
+   "max": [
+    -40.8977,
+    -22.45,
+    -40.0
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 2.11
+  },
+  "Screw cap 2": {
+   "solids": 1,
+   "faces": 3,
+   "valid": true,
+   "volume_mm3": 65.802,
+   "area_mm2": 99.867,
+   "min": [
+    -46.4977,
+    -28.05,
+    -77.0662
+   ],
+   "max": [
+    -40.7977,
+    -22.35,
+    -73.0811
+   ],
+   "material": "pc",
+   "group": "stationary",
+   "mass_g": 0.08
+  },
+  "Cover screw 3": {
+   "solids": 1,
+   "faces": 5,
+   "valid": true,
+   "volume_mm3": 268.237,
+   "area_mm2": 370.609,
+   "min": [
+    40.8977,
+    -27.95,
+    -72.2811
+   ],
+   "max": [
+    46.3977,
+    -22.45,
+    -40.0
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 2.11
+  },
+  "Screw cap 3": {
+   "solids": 1,
+   "faces": 3,
+   "valid": true,
+   "volume_mm3": 65.8,
+   "area_mm2": 99.865,
+   "min": [
+    40.7977,
+    -28.05,
+    -77.0662
+   ],
+   "max": [
+    46.4977,
+    -22.35,
+    -73.0811
+   ],
+   "material": "pc",
+   "group": "stationary",
+   "mass_g": 0.08
+  },
+  "Coupler": {
+   "solids": 1,
+   "faces": 12,
+   "valid": true,
+   "volume_mm3": 33636.679,
+   "area_mm2": 12417.827,
+   "min": [
+    -17.0,
+    -17.0,
+    50.0
+   ],
+   "max": [
+    17.0,
+    17.0,
+    112.0
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 264.05
+  },
+  "Downrod": {
+   "solids": 1,
+   "faces": 8,
+   "valid": true,
+   "volume_mm3": 48619.349,
+   "area_mm2": 38071.102,
+   "min": [
+    -13.35,
+    -13.35,
+    90.5
+   ],
+   "max": [
+    13.35,
+    13.35,
+    340.5
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 381.66
+  },
+  "Canopy": {
+   "solids": 1,
+   "faces": 4,
+   "valid": true,
+   "volume_mm3": 49643.881,
+   "area_mm2": 63056.873,
+   "min": [
+    -86.0032,
+    -86.0032,
+    313.8979
+   ],
+   "max": [
+    86.0032,
+    86.0032,
+    352.5
+   ],
+   "material": "abs",
+   "group": "stationary",
+   "mass_g": 52.13
+  },
+  "Sleeve": {
+   "solids": 1,
+   "faces": 4,
+   "valid": true,
+   "volume_mm3": 23918.501,
+   "area_mm2": 37427.438,
+   "min": [
+    -28.8,
+    -28.8,
+    47.0
+   ],
+   "max": [
+    28.8,
+    28.8,
+    188.0
+   ],
+   "material": "abs",
+   "group": "stationary",
+   "mass_g": 25.11
+  },
+  "Ceiling bracket (reference)": {
+   "solids": 1,
+   "faces": 20,
+   "valid": true,
+   "volume_mm3": 17304.303,
+   "area_mm2": 10131.276,
+   "min": [
+    -35.0,
+    -20.0,
+    322.5
+   ],
+   "max": [
+    35.0,
+    20.0,
+    354.5
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 135.84
+  },
+  "Suspension bolt (reference)": {
+   "solids": 1,
+   "faces": 3,
+   "valid": true,
+   "volume_mm3": 3455.752,
+   "area_mm2": 1539.38,
+   "min": [
+    -5.0,
+    -22.0,
+    321.5
+   ],
+   "max": [
+    5.0,
+    22.0,
+    331.5
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 27.13
+  },
+  "Downrod bolt (reference)": {
+   "solids": 1,
+   "faces": 3,
+   "valid": true,
+   "volume_mm3": 1130.973,
+   "area_mm2": 810.531,
+   "min": [
+    -3.0,
+    -20.0,
+    99.0
+   ],
+   "max": [
+    3.0,
+    20.0,
+    105.0
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 8.88
+  },
+  "Shaft bolt 1": {
+   "solids": 1,
+   "faces": 3,
+   "valid": true,
+   "volume_mm3": 1130.973,
+   "area_mm2": 810.531,
+   "min": [
+    -3.0,
+    -20.0,
+    59.0
+   ],
+   "max": [
+    3.0,
+    20.0,
+    65.0
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 8.88
+  },
+  "Shaft bolt 2": {
+   "solids": 1,
+   "faces": 3,
+   "valid": true,
+   "volume_mm3": 1130.973,
+   "area_mm2": 810.531,
+   "min": [
+    -3.0,
+    -20.0,
+    75.0
+   ],
+   "max": [
+    3.0,
+    20.0,
+    81.0
+   ],
+   "material": "steel",
+   "group": "stationary",
+   "mass_g": 8.88
+  },
+  "Controller board": {
+   "solids": 126,
+   "faces": 2374,
+   "valid": true,
+   "volume_mm3": 13752.675,
+   "area_mm2": 19211.001,
+   "min": [
+    -46.0,
+    -46.0,
+    -76.895
+   ],
+   "max": [
+    46.0,
+    46.0,
+    -52.515
+   ],
+   "material": "pcb",
+   "group": "stationary"
+  }
+ }
+}

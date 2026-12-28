@@ -1,0 +1,142 @@
+{
+ "evidence": "analytical",
+ "supply": {
+  "nominal_v": 24.0,
+  "min_v": 21.6,
+  "max_v": 26.4
+ },
+ "motor": {
+  "type": "outer-rotor PMSM, 12 slots, 14 poles",
+  "pole_pairs": 7,
+  "phase_resistance_ohm": 0.8,
+  "phase_inductance_mh": 2.0,
+  "bemf_phase_peak_v": 9.8,
+  "no_load_loss_w": 1.3,
+  "airgap_diameter_mm": 110,
+  "stack_mm": 20,
+  "status": "provisional, not measured",
+  "flux_linkage_wb": 0.05048204031410316,
+  "winding": {
+   "turns_per_phase": 215.199,
+   "turns_per_coil": 53.8,
+   "wire_mm": 0.621,
+   "copper_g": 114.194,
+   "fill": 0.436,
+   "tooth_t": 1.63,
+   "l_ratio": 1.252
+  }
+ },
+ "driver": {
+  "part": "MCF8315D",
+  "rds_hot_factor": 1.47,
+  "rtheta_ja": 30.5,
+  "slew_v_per_us": 125,
+  "pwm_khz": 25,
+  "quiescent_ma": 12,
+  "iout_peak_a": 3.5,
+  "rds_hs_ls_ohm": 0.265
+ },
+ "speeds": [
+  {
+   "speed": "1",
+   "rpm": 95.338,
+   "shaft_w": 1.048,
+   "torque_nm": 0.105,
+   "phase_a_peak": 0.251,
+   "phase_v_peak": 3.778,
+   "copper_w": 0.076,
+   "driver_w": 0.362,
+   "dc_w": 2.466
+  },
+  {
+   "speed": "2",
+   "rpm": 117.848,
+   "shaft_w": 1.979,
+   "torque_nm": 0.16,
+   "phase_a_peak": 0.362,
+   "phase_v_peak": 4.721,
+   "copper_w": 0.157,
+   "driver_w": 0.406,
+   "dc_w": 3.628
+  },
+  {
+   "speed": "3",
+   "rpm": 139.829,
+   "shaft_w": 3.306,
+   "torque_nm": 0.226,
+   "phase_a_peak": 0.49,
+   "phase_v_peak": 5.663,
+   "copper_w": 0.288,
+   "driver_w": 0.466,
+   "dc_w": 5.259
+  },
+  {
+   "speed": "4",
+   "rpm": 167.9,
+   "shaft_w": 5.723,
+   "torque_nm": 0.326,
+   "phase_a_peak": 0.685,
+   "phase_v_peak": 6.896,
+   "copper_w": 0.562,
+   "driver_w": 0.576,
+   "dc_w": 8.217
+  },
+  {
+   "speed": "5",
+   "rpm": 207.889,
+   "shaft_w": 10.864,
+   "torque_nm": 0.499,
+   "phase_a_peak": 1.02,
+   "phase_v_peak": 8.713,
+   "copper_w": 1.248,
+   "driver_w": 0.816,
+   "dc_w": 14.532
+  },
+  {
+   "speed": "6",
+   "rpm": 253.837,
+   "shaft_w": 19.777,
+   "torque_nm": 0.744,
+   "phase_a_peak": 1.49,
+   "phase_v_peak": 10.89,
+   "copper_w": 2.665,
+   "driver_w": 1.265,
+   "dc_w": 25.626
+  },
+  {
+   "speed": "boost",
+   "rpm": 264.827,
+   "shaft_w": 22.459,
+   "torque_nm": 0.81,
+   "phase_a_peak": 1.616,
+   "phase_v_peak": 11.425,
+   "copper_w": 3.135,
+   "driver_w": 1.407,
+   "dc_w": 29.0
+  }
+ ],
+ "blade": {
+  "count": 3,
+  "sweep_mm": 1200,
+  "root_radius_mm": 150.0,
+  "chord_root_mm": 190.0,
+  "chord_tip_mm": 120.0,
+  "pitch_root_deg": 20.0,
+  "pitch_tip_deg": 9.5
+ },
+ "prediction": {
+  "air_cmm": 250,
+  "air_low": 235,
+  "air_high": 267,
+  "noise_db": 50,
+  "driver_junction_c": 102.9
+ },
+ "pcb": {
+  "shape": "round",
+  "diameter_mm": 92,
+  "thickness_mm": 1.6,
+  "space_room_side_mm": 14.5,
+  "space_ceiling_side_mm": 26,
+  "layers": 4
+ }
+}

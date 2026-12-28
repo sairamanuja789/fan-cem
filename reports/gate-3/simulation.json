@@ -1,0 +1,118 @@
+{
+ "raw": {
+  "reverse": {
+   "vmin": -2.299048e-05,
+   "irev": -1.254816e-07
+  },
+  "normal": {
+   "vload": 23.86989,
+   "vgs": 11.90434,
+   "vin2": 23.89835
+  },
+  "inrush": {
+   "ipk": 124.6818,
+   "i2t": 0.6937612,
+   "vpk": 26.39715
+  },
+  "surge": {
+   "vpk": 27.18049,
+   "vdc": 26.27154,
+   "ipk": 12.41236
+  },
+  "surge2": {
+   "vpk": 44.10937,
+   "vdc": 26.2715,
+   "ipk": 225.5263
+  },
+  "regen": {
+   "vpk": 31.759
+  },
+  "bridge": {
+   "irms": 1.13535,
+   "ipk": 1.642189,
+   "idc": 1.151895,
+   "icap": 0.239607,
+   "vmax": 23.9585,
+   "vmin": 23.81542
+  }
+ },
+ "checks": [
+  {
+   "check": "Reversed 26.4 V supply: lowest voltage on the 24 V rail (V)",
+   "value": -0.0,
+   "op": ">",
+   "limit": -0.5,
+   "ok": true
+  },
+  {
+   "check": "Normal load 1.21 A: loss in fuse and switch (V)",
+   "value": 0.13,
+   "op": "<",
+   "limit": 0.3,
+   "ok": true
+  },
+  {
+   "check": "Switch gate-source voltage, limit 20 V (V)",
+   "value": 11.904,
+   "op": "<",
+   "limit": 16,
+   "ok": true
+  },
+  {
+   "check": "Plug-in inrush energy, fuse melts at 20.2 A2s",
+   "value": 0.694,
+   "op": "<",
+   "limit": 8.064,
+   "ok": true
+  },
+  {
+   "check": "Plug-in overshoot on the 24 V rail (V)",
+   "value": 26.397,
+   "op": "<",
+   "limit": 40,
+   "ok": true
+  },
+  {
+   "check": "Surge 500 V / 42 ohm: peak on the 24 V rail (V)",
+   "value": 27.18,
+   "op": "<",
+   "limit": 40,
+   "ok": true
+  },
+  {
+   "check": "Motor feeds 1.5 A back into a blocked supply: peak (V)",
+   "value": 31.759,
+   "op": "<",
+   "limit": 40,
+   "ok": true
+  },
+  {
+   "check": "Phase current against the design value (ratio)",
+   "value": 0.994,
+   "op": "~",
+   "limit": 1,
+   "ok": true
+  },
+  {
+   "check": "DC input current against the design value (ratio)",
+   "value": 0.977,
+   "op": "~",
+   "limit": 1,
+   "ok": true
+  },
+  {
+   "check": "Ripple current in each bulk capacitor, rating 0.67 A (A rms)",
+   "value": 0.24,
+   "op": "<",
+   "limit": 0.536,
+   "ok": true
+  },
+  {
+   "check": "Supply ripple at the driver (V peak to peak)",
+   "value": 0.143,
+   "op": "<",
+   "limit": 1.0,
+   "ok": true
+  }
+ ]
+}

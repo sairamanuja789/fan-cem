@@ -1,0 +1,20 @@
+{
+  "project": "electronics/pcb/fan-controller.kicad_pro",
+  "pcb": "electronics/pcb/fan-controller.kicad_pcb",
+  "schematic": "electronics/pcb/fan-controller.kicad_sch",
+  "mech": "mech/assemblies/fan-assembly.step",
+  "mechShow": [
+    "mech/assemblies/fan-exploded.step",
+    "mech/pcb-model/fan-controller.step",
+    "mech/enclosure/pod-upper.step",
+    "mech/enclosure/pod-carrier.step",
+    "mech/enclosure/pod-cover.step",
+    "mech/enclosure/ir-window.step",
+    "mech/parts/blade.step",
+    "mech/parts/blade-arm.step",
+    "mech/parts/housing-upper.step",
+    "mech/parts/housing-lower.step",
+    "mech/parts/coupler.step",
+    "mech/parts/canopy.step"
+  ]
+}

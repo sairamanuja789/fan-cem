@@ -1,0 +1,29 @@
+# Tools and environments: scripts/setup.sh and scripts/setup-integrations.sh rebuild them
+/tools/downloads/
+/tools/venvs/
+/tools/KiCadRoutingTools
+/tools/.KiCadRoutingTools/
+__pycache__/
+target/
+
+# Generated meshes and pages: scripts/build-all.sh rebuilds them. STEP files are kept.
+*.stl
+*.glb
+*.obj
+*.vtk
+*.vtu
+*.vtp
+/mechanical/fan-3d-viewer.html
+
+# Simulation and tool output
+/validation/smoke/out/
+/simulation/runs/
+/.backplane/
+
+# Never commit credentials or personal settings
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json

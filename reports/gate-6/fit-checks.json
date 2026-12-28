@@ -1,0 +1,221 @@
+{
+ "checks": [
+  {
+   "check": "Overlapping part pairs",
+   "value": 0.0,
+   "op": "=",
+   "limit": 0,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "check": "Invalid solids",
+   "value": 0.0,
+   "op": "=",
+   "limit": 0,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "check": "Board height in the pod, error",
+   "value": 0.09,
+   "op": "<=",
+   "limit": 0.1,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "check": "Air gap, stator to magnets",
+   "value": 1.0,
+   "op": ">=",
+   "limit": 0.9,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "check": "Smallest other gap, spinning to fixed (lower housing / retaining ring 2)",
+   "value": 1.0,
+   "op": ">=",
+   "limit": 0.9,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "check": "Gap, spinning housing to fixed pod",
+   "value": 6.2,
+   "op": ">=",
+   "limit": 5,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "check": "Board and parts to pod cover, nearest",
+   "value": 1.0,
+   "op": ">=",
+   "limit": 1.0,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "check": "Tallest part to cover floor",
+   "value": 2.705,
+   "op": ">=",
+   "limit": 1.5,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "check": "Room above the mated plugs for bending wires",
+   "value": 9.5,
+   "op": ">=",
+   "limit": 8,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "check": "Antenna to nearest metal in the fan (pod carrier plate)",
+   "value": 25.118,
+   "op": ">=",
+   "limit": 15,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "check": "Blade sweep, error",
+   "value": 0.0,
+   "op": "<=",
+   "limit": 0.5,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "check": "Thinnest blade wall over the arm",
+   "value": 1.146,
+   "op": ">=",
+   "limit": 1.0,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "check": "Infrared lens to window centre",
+   "value": 0.175,
+   "op": "<=",
+   "limit": 2.5,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "check": "Blade bending frequency, times per turn at top speed (estimate)",
+   "value": 3.592,
+   "op": ">=",
+   "limit": 3.3,
+   "unit": "x",
+   "ok": true
+  },
+  {
+   "check": "Closest any speed comes to 1-6 blade vibrations per turn (estimate)",
+   "value": 6.817,
+   "op": ">=",
+   "limit": 6,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "check": "Arm stress from weight and spin (estimate)",
+   "value": 5.19,
+   "op": "<=",
+   "limit": 20,
+   "unit": "MPa",
+   "ok": true
+  },
+  {
+   "check": "Total mass with solid blades",
+   "value": 5.193,
+   "op": "<=",
+   "limit": 5.5,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "clashes": [],
+ "flap": [
+  [
+   "1",
+   9.4
+  ],
+  [
+   "2",
+   7.64
+  ],
+  [
+   "3",
+   6.48
+  ],
+  [
+   "4",
+   5.44
+  ],
+  [
+   "5",
+   4.46
+  ],
+  [
+   "6",
+   3.73
+  ],
+  [
+   "boost",
+   3.59
+  ]
+ ],
+ "mass_g": {
+  "Retaining ring 1": 1.4,
+  "Retaining ring 2": 1.4,
+  "Retaining ring 3": 1.4,
+  "Bearing spacer upper": 2.7,
+  "Bearing spacer lower": 2.3,
+  "Shaft (fixed, hollow)": 148.2,
+  "Stator hub": 69.9,
+  "Stator core (reference)": 765.2,
+  "Windings (reference)": 234.5,
+  "Magnets (reference)": 164.0,
+  "Rotor ring": 270.4,
+  "Upper housing": 322.0,
+  "Lower housing": 322.0,
+  "Bearing 6203 upper": 97.0,
+  "Bearing 6203 lower": 97.0,
+  "Blade 1": 453.5,
+  "Blade arm 1": 107.2,
+  "Blade screws 1": 30.7,
+  "Blade 2": 453.5,
+  "Blade arm 2": 107.2,
+  "Blade screws 2": 30.7,
+  "Blade 3": 453.5,
+  "Blade arm 3": 107.2,
+  "Blade screws 3": 30.7,
+  "Pod upper housing": 49.3,
+  "Pod carrier plate": 27.0,
+  "Pod screw 1": 0.7,
+  "Pod screw 2": 0.7,
+  "Pod screw 3": 0.7,
+  "Pod cover": 62.4,
+  "Infrared window": 0.4,
+  "Light guide": 0.1,
+  "Cover screw 1": 2.4,
+  "Cover screw 2": 2.4,
+  "Cover screw 3": 2.4,
+  "Board screw 1": 1.0,
+  "Board screw 2": 1.0,
+  "Board screw 3": 1.0,
+  "Coupler": 264.0,
+  "Downrod": 381.7,
+  "Canopy": 50.3,
+  "Ceiling bracket (reference)": 135.8,
+  "Suspension bolt (reference)": 27.1,
+  "Downrod bolt (reference)": 8.9,
+  "Shaft bolt 1": 8.9,
+  "Shaft bolt 2": 8.9
+ },
+ "rotating_kg": 2.85,
+ "total_kg": 5.19
+}

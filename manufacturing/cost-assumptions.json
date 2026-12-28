@@ -1,0 +1,17 @@
+{
+ "_note": "US dollars for one fan, [low, high]. General-knowledge guesses, not quotations. Only the electronic parts line is calculated, from price_usd in electronics/components/parts.json.",
+ "quantities": [10, 100, 1000, 10000],
+ "parts_price_factor": [2.2, 1.4, 1.0, 0.8],
+ "parts_uncertainty": 0.25,
+ "lines": {
+  "Bare circuit board": [[15, 35], [4, 9], [1.8, 3.5], [1.2, 2.2]],
+  "Board assembly and test": [[20, 50], [6, 14], [2, 4], [1, 2.2]],
+  "Motor": [[150, 400], [40, 90], [14, 24], [11, 18]],
+  "Metal housings, arms and coupler": [[200, 500], [60, 140], [10, 18], [7, 12]],
+  "Blades and plastic parts": [[80, 250], [25, 70], [5, 9], [3.5, 6]],
+  "Downrod, canopy, fixings, packing": [[20, 40], [8, 15], [4, 7], [3, 5]],
+  "Infrared remote": [[3, 6], [2.5, 4], [1.5, 2.5], [1, 2]],
+  "Final assembly and test": [[60, 150], [15, 35], [4, 8], [2.5, 5]],
+  "Share of moulds and dies": [[0, 0], [0, 0], [40, 90], [5, 11]]
+ }
+}
