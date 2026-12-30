@@ -1,6 +1,6 @@
 """Geometry fingerprint and regression check. Rebuilds a design from its CAD source in memory; never writes to its exports.
-usage (CAD Python): geometry.py measure DESIGN OUT.json | compare BASE.json NEW.json | step FILE.step OUT.json | step-compare BASE.json STEP.json"""
-import json, sys, time
+usage (CAD Python): geometry.py measure DESIGN OUT.json | export DESIGN DIR | compare BASE.json NEW.json | step FILE.step OUT.json | step-compare BASE.json STEP.json"""
+import json, re, sys, time
 from pathlib import Path
 from revision import DESIGNS, revision
 
@@ -13,7 +13,12 @@ def facts(shape):
     return dict(solids=len(shape.solids()), faces=len(shape.faces()), valid=bool(shape.is_valid), volume_mm3=round(shape.volume, 3), area_mm2=round(shape.area, 3), min=r(b.min), max=r(b.max))
 
 
-def measure(design):
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def measure(design, export=None):
+    """Rebuild a design and measure it. With export, also write a STEP file of each part and of the whole fan into that folder, for other tools to read."""
     d = DESIGNS[design] / "mechanical"; sys.path.insert(0, str(d)); t = time.time()
     import fan_model as F
     parts, ceiling = F.build()
@@ -22,6 +27,12 @@ def measure(design):
         f = facts(p["shape"]); f.update(material=p["material"], group=p["group"])
         if p["material"] in dens: f["mass_g"] = round(p["shape"].volume / 1000 * dens[p["material"]], 2)
         out[p["name"]] = f
+    if export:
+        from build123d import Compound, export_step
+        (export / "parts").mkdir(parents=True, exist_ok=True)
+        for p in parts:
+            if p["name"] != "Controller board": export_step(p["shape"], str(export / "parts" / f"{slug(p['name'])}.step"))
+        export_step(Compound(label=f"{design} {revision(design)}", children=[p["shape"] for p in parts]), str(export / "assembly.step"))
     total = sum(f.get("mass_g", 0) for n, f in out.items() if "Ceiling" not in n and "Suspension" not in n) + 45      # as in verify_fan.py: 45 g for the loaded board
     lo, hi = ([fn(f[k][i] for f in out.values()) for i in range(3)] for k, fn in (("min", min), ("max", max)))
     return dict(design=design, revision=revision(design), evidence="CAD model", parts=len(out), solids=sum(f["solids"] for f in out.values()), min=lo, max=hi, total_kg=round(total / 1000, 4),
@@ -63,6 +74,10 @@ if __name__ == "__main__":
     if job in ("measure", "step"):
         r = measure(a[0]) if job == "measure" else read_step(a[0])
         Path(a[1]).write_text(json.dumps(r, indent=1) + "\n")
+        print(json.dumps({k: v for k, v in r.items() if k != "part"}))
+    elif job == "export":
+        out = Path(a[1]).resolve(); out.mkdir(parents=True, exist_ok=True); r = measure(a[0], out)
+        (out / "geometry.json").write_text(json.dumps(r, indent=1) + "\n")      # written last: its presence means the folder is complete
         print(json.dumps({k: v for k, v in r.items() if k != "part"}))
     elif job in ("compare", "step-compare"):
         x, y = (json.loads(Path(p).read_text()) for p in a); bad = (differences if job == "compare" else step_differences)(x, y)

@@ -10,6 +10,8 @@ the motor is an assumed one, and firmware is left out on purpose.
 
 | To see | Open |
 |---|---|
+| The whole project in plain words: what, how, results, risks | [documentation/project-overview.md](documentation/project-overview.md) |
+| How it was built, step by step, and the tech stack with reasons | [documentation/technical-implementation.md](documentation/technical-implementation.md) |
 | What was built and what the checks say | [reports/results.md](reports/results.md) |
 | The fan in 3D, in a browser (works offline) | [mechanical/fan-3d-viewer.html](mechanical/fan-3d-viewer.html) |
 | Dimensioned drawings | [mechanical/drawings/fan-drawings.pdf](mechanical/drawings/fan-drawings.pdf) |
